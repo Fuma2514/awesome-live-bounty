@@ -109,3 +109,15 @@ fresh `verified_at` date. No source, no merge.
 
 [MIT](LICENSE). Program names and trademarks belong to their owners; this
 list is independent curation, not endorsement.
+
+## Go further
+
+- **TriageDesk** ($19, coming soon) — the full offline bounty ops desk:
+  pipeline, EV scoring, stale flags, follow-up reminders, and SubmitGate
+  built in. One HTML file, no account. No similar product found in our
+  research. The listing is still a draft and not live yet, so it cannot be
+  bought today: https://fuma251.gumroad.com/l/vyndbk — this section will be
+  updated once it opens.
+- **Sponsor** — if this list saved you time, sponsorship keeps it
+  maintained: https://github.com/sponsors/Fuma2514 (visible once GitHub
+  Sponsors is active for the account).
